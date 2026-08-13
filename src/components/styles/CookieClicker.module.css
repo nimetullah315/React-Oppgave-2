@@ -1,0 +1,38 @@
+.card {
+    width: 350px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    margin:20px;
+    border-radius: 15px;
+    background-color: bisque;
+    box-shadow: 1px 2px 8px 2px rgb(226, 209, 111);
+    transition: all .2s ease-in;
+    box-sizing: border-box;
+}
+
+.card:hover {
+    border-color:goldenrod;
+    transform: translateY(-2px);
+}
+
+.btn {
+    background-color: transparent;
+    border: none;
+    transition: transform .3s ease;
+}
+
+.btn:hover {
+    transform: rotate(720deg);
+    cursor: pointer;
+}
+
+.btnImg {
+    width: 50px;
+    height: 50px;
+    
+}
